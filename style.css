@@ -1,0 +1,22 @@
+body { background: #000; color: #eee; font-family: system-ui, sans-serif; }
+.glass-nav { background: rgba(0,0,0,0.95) !important; backdrop-filter: blur(12px); }
+.hero-banner {
+    height: 85vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.85)), url('https://picsum.photos/id/1015/1920/1080') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.section-title { color: #ffd700; }
+.card { background: #111; border: 1px solid #ffd70033; transition: 0.4s; }
+.card:hover { transform: translateY(-15px); box-shadow: 0 20px 40px rgba(255,215,0,0.2); }
+.btn-floating {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    font-size: 1.8rem;
+    box-shadow: 0 10px 30px rgba(220,20,60,0.5);
+}

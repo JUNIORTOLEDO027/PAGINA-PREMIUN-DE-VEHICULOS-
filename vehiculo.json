@@ -1,0 +1,52 @@
+{
+  "vehiculos": [
+    {
+      "marca": "Ferrari",
+      "modelo": "488 Pista Drag",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqpIlpRDZXOXNYu0WNiR0kgp_MQ6yEsgcADxzevXDrsMAUWAQZ4lchD3g&s=10",
+      "precio_venta": 520000
+    },
+    {
+      "marca": "Lamborghini",
+      "modelo": "Huracan STO Tuned",
+      "imagen": "https://pbs.twimg.com/media/FE_tXbJXIAE-oVl.jpg",
+      "precio_venta": 420000
+    },
+    {
+      "marca": "McLaren",
+      "modelo": "720S GT3X",
+      "imagen": "https://thumbs.dreamstime.com/b/elegante-mclaren-s-gt-superdeportivo-con-rayas-azules-y-dise%C3%B1o-aerodin%C3%A1mico-sobre-fondo-oscuro-421659838.jpg",
+      "precio_venta": 610000
+    },
+    {
+      "marca": "Bugatti",
+      "modelo": "Chiron Super Sport",
+      "imagen": "https://i.gaw.to/content/photos/62/10/621089-bugatti-chiron-super-sport-l-ultime-la-derniere-des-500.jpg",
+      "precio_venta": 3500000
+    },
+    {
+      "marca": "BMW",
+      "modelo": "M4 Competition",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCf1mUYkyi41YFdJqMfaOPhtEQhhwAYLYmijuBu96QUwzQgVhkuINISjw&s=10",
+      "precio_venta": 85000
+    },
+    {
+      "marca": "Nissan",
+      "modelo": "GT-R R35 Nismo",
+      "imagen": "https://cdn.motor1.com/images/mgl/Av02V/s3/2022-nissan-gt-r-nismo-special-edition.jpg",
+      "precio_venta": 310000
+    },
+    {
+      "marca": "Nissan",
+      "modelo": "Skyline R34 GT-R",
+      "imagen": "https://www.autonocion.com/wp-content/uploads/2023/04/Nissan-Skyline-R34-GT-R-Paul-Walker-0.jpeg",
+      "precio_venta": 280000
+    },
+    {
+      "marca": "Rolls-Royce",
+      "modelo": "Cullinan",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw8ht2IrFUOMHw5oaLuK_3BAxgttGX7PRPrDXsPYuEpZSrn64JTweY0AL8&s=10",
+      "precio_venta": 450000
+    }
+  ]
+}
